@@ -6,21 +6,21 @@ using System.Threading.Tasks;
 
 namespace Generics1
 {
-    class PrintService
+    class PrintService<T>
     {
         //Write a program that reads a set of N integers (N from 1 to 10) and then prints these numbers
         //in an organized way, as shown in the example. Then, display the first value that was entered.
 
-        private int[] values = new int[10];
+        private T[] values = new T[10];
         private int count = 0;
 
-        public void AddValue(int value)
+        public void AddValue(T value)
         {
             values[count] = value;
             count++;
         }
 
-        public int First()
+        public T First()
         {
             return values[0];
         }

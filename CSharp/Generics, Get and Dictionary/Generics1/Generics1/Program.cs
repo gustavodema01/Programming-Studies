@@ -14,7 +14,7 @@ namespace Generics1
             Console.Write("How many values?: ");
             int n = int.Parse(Console.ReadLine());
 
-            PrintService printService = new PrintService();
+            PrintService<int> printService = new PrintService<int>();
 
             for (int i = 0; i< n; i++)
             {
