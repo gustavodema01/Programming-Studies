@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\generics2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|solutionrelative:generics2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\generics2\\services\\calculationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|solutionrelative:generics2\\services\\calculationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\generics2\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914B0027-60AA-4BD5-97D0-43461FFCED87}|Generics2\\Generics2.csproj|solutionrelative:generics2\\entities\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Entities\\Products.cs",
+              "RelativeDocumentMoniker": "Generics2\\Entities\\Products.cs",
+              "ToolTip": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Entities\\Products.cs",
+              "RelativeToolTip": "Generics2\\Entities\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:41:12.421Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculationServices.cs",
+              "DocumentMoniker": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Services\\CalculationServices.cs",
+              "RelativeDocumentMoniker": "Generics2\\Services\\CalculationServices.cs",
+              "ToolTip": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Services\\CalculationServices.cs",
+              "RelativeToolTip": "Generics2\\Services\\CalculationServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:40:12.862Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Program.cs",
+              "RelativeDocumentMoniker": "Generics2\\Program.cs",
+              "ToolTip": "C:\\Users\\Gus\\OneDrive\\Desktop\\Programming Studies\\CSharp\\Generics, Get and Dictionary\\Generics2\\Generics2\\Program.cs",
+              "RelativeToolTip": "Generics2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T14:53:37.866Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
