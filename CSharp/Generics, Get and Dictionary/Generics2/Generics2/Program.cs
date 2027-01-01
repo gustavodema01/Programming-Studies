@@ -10,7 +10,7 @@ namespace Generics2
         {
             //A consulting company wants to evaluate the performance of products and employees, among other things.
             //One of the calculations it needs is finding the largest item in a set of elements.
-            //Write a program that reads a set of N products, as shown in the example, and then displays the most expensive one.
+            //Write a program that reads a set of N products, as shown in the example, and then displays the most expensive one
 
             Console.Write("Enter N Products:");
             int N = int.Parse(Console.ReadLine());
